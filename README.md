@@ -1,2 +1,2 @@
-# OtherFiles
-random place to store files for any sort of my guides
+# Software-Patches
+A repo where I place various software patches for my guides or in general.
